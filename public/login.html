@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#1d2a22">
+  <title>تسجيل الدخول | منظومة حضور وإدارة الأفراد</title>
+  <link rel="stylesheet" href="css/variables.css">
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/login.css">
+</head>
+<body>
+  <div class="login-page">
+    <section class="login-hero">
+      <div class="login-hero-copy">
+        <span class="login-kicker">مركز متابعة القوة</span>
+        <h1>منظومة حضور وإدارة الأفراد</h1>
+        <p>منصة محلية لإدارة المجندين والمعاونين والإجازات مع واجهة تشغيلية واضحة وتقارير جاهزة للطباعة.</p>
+      </div>
+
+      <div class="login-feature-list">
+        <div class="login-feature">
+          <strong>جاهزية يومية</strong>
+          <span>رؤية مباشرة للحضور والإجازات والتغطية الحالية.</span>
+        </div>
+        <div class="login-feature">
+          <strong>اعتماد منظم</strong>
+          <span>متابعة طلبات الإجازة وقرارات الرفض أو الموافقة من نفس النظام.</span>
+        </div>
+        <div class="login-feature">
+          <strong>تشغيل داخل الشبكة</strong>
+          <span>المنظومة تعمل عبر الشبكة المحلية بما يدعم الاستخدام الإداري الآمن.</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="login-box">
+      <div class="login-box-header">
+        <span class="login-badge">دخول آمن</span>
+        <h2>تسجيل الدخول</h2>
+        <p>استخدم بيانات حسابك للوصول إلى لوحة المتابعة والإدارة.</p>
+      </div>
+
+      <form id="loginForm">
+        <div class="form-group">
+          <label for="username">اسم المستخدم</label>
+          <input type="text" id="username" name="username" required autocomplete="username">
+        </div>
+        <div class="form-group">
+          <label for="password">كلمة المرور</label>
+          <input type="password" id="password" name="password" required autocomplete="current-password">
+        </div>
+        <div class="error-msg" id="errorMsg"></div>
+        <button type="submit" class="btn-login" id="loginSubmitBtn">دخول</button>
+      </form>
+    </section>
+  </div>
+
+  <script src="js/api.js"></script>
+  <script src="js/login.js"></script>
+</body>
+</html>

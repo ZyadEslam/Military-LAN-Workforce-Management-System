@@ -1,0 +1,72 @@
+@media print {
+  body {
+    background: white !important;
+    color: black !important;
+  }
+
+  body::before,
+  .sidebar,
+  .sidebar-overlay,
+  .topbar,
+  .btn,
+  .page-intro,
+  .metric-grid,
+  .report-grid,
+  .table-topbar,
+  .form-actions {
+    display: none !important;
+  }
+
+  .main-content,
+  .content-shell {
+    padding: 0 !important;
+    margin: 0 !important;
+    display: block !important;
+  }
+
+  #pageContent > *:not(#printArea) {
+    display: none !important;
+  }
+
+  #printArea {
+    display: block !important;
+    visibility: visible !important;
+  }
+
+  .print-area table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 12px;
+  }
+
+  .print-area table th,
+  .print-area table td {
+    border: 1px solid #b9b9b9;
+    padding: 8px 10px;
+    text-align: right;
+  }
+
+  .print-area table th {
+    background: #efefef;
+  }
+
+  .print-header {
+    text-align: center;
+    margin-bottom: 20px;
+    padding-bottom: 12px;
+    border-bottom: 2px solid #333;
+  }
+
+  .print-header h1 {
+    font-size: 1.5rem;
+    margin-bottom: 6px;
+  }
+
+  .print-footer {
+    margin-top: 18px;
+    padding-top: 12px;
+    border-top: 1px solid #ccc;
+    font-size: 0.9rem;
+    color: #444;
+  }
+}
